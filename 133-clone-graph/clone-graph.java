@@ -17,9 +17,9 @@ class Node {
     }
 }
 */
-import java.util.*;
+import java.util.HashMap;
 class Solution {
-    Map<Node, Node> visited = new HashMap<>();
+    HashMap<Node, Node> visited = new HashMap<>();
     public Node cloneGraph(Node node) {
         if(node == null) return null;
 
